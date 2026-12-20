@@ -53,7 +53,7 @@ footer{color:var(--muted);font-size:12px;text-align:center;margin-top:20px}
 </div>
 <div class="result-head"><h2>All equivalent units</h2><span class="hint">Updates as you type</span></div>
 <div class="results" id="results" aria-live="polite"></div>
-<p class="note">Conversion basis: 1 stud = 11.02 inches (exact factor used: 0.279908 m). Metric and imperial units use standard definitions.</p>
+<p class="note">Conversion basis: 1 stud = 11.02 inches = 0.279908 m; 1 PC block = 2.5 studs. Metric and imperial units use standard definitions.</p>
 </section>
 <footer>Runs entirely in your browser · No tracking · No dependencies</footer>
 </main>
@@ -62,6 +62,7 @@ footer{color:var(--muted);font-size:12px;text-align:center;margin-top:20px}
   // All values are stored as metres per unit.
   const units = [
     {id:'stud',name:'Studs',symbol:'stud',metres:0.279908},
+    {id:'pc',name:'PC Blocks',symbol:'PC blocks',metres:2.5*0.279908},
     {id:'m',name:'Metres',symbol:'m',metres:1},
     {id:'cm',name:'Centimetres',symbol:'cm',metres:0.01},
     {id:'km',name:'Kilometres',symbol:'km',metres:1000},
