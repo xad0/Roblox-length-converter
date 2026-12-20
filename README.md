@@ -1,31 +1,29 @@
 # Roblox Length Converter
 
-> **Live website:** https://xad0.github.io/Roblox-length-converter/
+**[Open the live Roblox Length Converter](https://xad0.github.io/Roblox-length-converter/)**
 
-A responsive, dependency-free browser tool for converting Roblox studs and common metric/imperial length units.
+A responsive, dependency-free browser tool for converting Roblox studs to metric and imperial length units — and back again.
 
-## Units
-- Roblox studs
-- Metres
-- Centimetres
-- Kilometres
-- Feet
-- Inches
-
-Choose any unit as the input and any unit as the primary output. All six equivalent values update live. Includes unit swapping, reset, and copy controls.
+## Features
+- Convert between studs, metres, centimetres, kilometres, feet, and inches.
+- Choose any unit as the input and any unit as the output.
+- See all equivalent values update live.
+- Swap units, reset values, and copy results.
 
 ## Conversion basis
 `1 stud = 11.02 inches = 0.279908 metres`
 
-Metric and imperial units use standard definitions. The stud conversion uses the stated 0.279908 m factor.
+The converter uses the stated Roblox stud conversion factor of `0.279908 m` per stud. Metric and imperial units use standard definitions.
 
 ## Run locally
-Open `index.html` in any modern browser. No build step, framework, dependencies, backend, or API keys are needed.
+Open `index.html` in any modern browser. No build step, framework, dependencies, backend, or API keys are required.
 
-## Deploy with GitHub Pages
-1. In this repository, open **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select branch **main** and folder **/(root)**, then save.
-4. After GitHub finishes publishing, the site should be available at the link at the top of this README.
+## GitHub Pages deployment
+The live site is hosted with GitHub Pages from the `main` branch and repository root (`/(root)`). To configure it:
 
-The site is static and runs entirely in the browser.
+1. Open [Settings → Pages](https://github.com/xad0/Roblox-length-converter/settings/pages).
+2. Under **Build and deployment**, select **Deploy from a branch**.
+3. Set the branch to **main** and the folder to **/(root)**.
+4. Click **Save** and wait for GitHub Pages to publish the site.
+
+The website is static and runs entirely in your browser.
