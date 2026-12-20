@@ -5,15 +5,16 @@
 A responsive, dependency-free browser tool for converting Roblox studs to metric and imperial length units — and back again.
 
 ## Features
-- Convert between studs, metres, centimetres, kilometres, feet, and inches.
+- Convert between studs, Plane Crazy blocks (PC blocks), metres, centimetres, kilometres, feet, and inches.
 - Choose any unit as the input and any unit as the output.
 - See all equivalent values update live.
 - Swap units, reset values, and copy results.
 
 ## Conversion basis
-`1 stud = 11.02 inches = 0.279908 metres`
+`1 stud = 11.02 inches = 0.279908 metres`  
+`1 PC block = 2.5 studs = 0.69977 metres`
 
-The converter uses the stated Roblox stud conversion factor of `0.279908 m` per stud. Metric and imperial units use standard definitions.
+The converter uses the stated Roblox stud conversion factor of `0.279908 m` per stud and the Plane Crazy block factor of `2.5 studs` per PC block. Metric and imperial units use standard definitions.
 
 ## Run locally
 Open `index.html` in any modern browser. No build step, framework, dependencies, backend, or API keys are required.
